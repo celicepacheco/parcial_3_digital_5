@@ -1,0 +1,103 @@
+body {
+  font-family: 'Montserrat', sans-serif;
+  text-align: center;
+}
+
+
+#hero {
+  background-color: #041124;
+  color: #fff;
+  padding: 4% 6%;
+  text-align: left;
+}
+
+.navbar-brand {
+  font-family: 'Ubuntu', sans-serif;
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #c89b3c !important;
+}
+
+.titulo-principal {
+  font-weight: 900;
+  font-size: 3.5rem;
+  line-height: 1.2;
+}
+
+.download-button {
+  margin: 5% 3% 5% 0;
+  text-decoration: none !important;
+}
+
+
+#detalles {
+  padding: 7% 15%;
+  background-color: #fff;
+}
+
+.icon-arcane {
+  color: #e7c500;
+  margin-bottom: 1rem;
+}
+
+
+#campeones {
+  padding: 5% 15%;
+  background-color: #041124;
+  color: #fff;
+}
+
+#campeones h2 {
+  font-weight: 900;
+  color: #c89b3c;
+}
+
+
+#juego {
+  padding: 100px 0;
+  background-color: #f8f9fa;
+  color: #333;
+}
+
+#juego h2 {
+  font-size: 3rem;
+  font-weight: 900;
+  margin-bottom: 20px;
+}
+
+#juego p {
+  font-size: 1.2rem;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* Footer */
+#footer {
+  padding: 5% 15%;
+  background-color: #000;
+  color: #fff;
+}
+
+.social-icon {
+  margin: 15px;
+  color: #c89b3c;
+  font-size: 2rem;
+  transition: transform 0.3s;
+}
+
+.social-icon:hover {
+  transform: scale(1.2);
+  color: #fff;
+}
+
+.contenedor-mapa {
+  margin: 40px 0; 
+}
+
+.mapa-grieta {
+  width: 100%; 
+  max-width: 1000px; 
+  border-radius: 15px; 
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  border: 2px solid #c89b3c;
+}
